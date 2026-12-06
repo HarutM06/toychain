@@ -1,0 +1,11 @@
+[package]
+name = "toychain"
+version = "0.1.0"
+edition = "2021"
+
+# no dependencies on purpose: SHA-256 and secp256k1 ECDSA are written from scratch
+[dependencies]
+
+# the hand-written big-integer math is slow without optimisations
+[profile.dev]
+opt-level = 3
